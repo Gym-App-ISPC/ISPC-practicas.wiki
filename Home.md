@@ -1,2 +1,2 @@
 
-Bienvenido a la wiki de GYMAPP 2024!
+Bienvenido a la wiki de GYMAPP 2024!!!
