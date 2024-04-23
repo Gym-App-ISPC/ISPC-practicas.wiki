@@ -1,4 +1,4 @@
-### 24/04/2024 ---> 
+### 24/04/2024
 * Se creó el registro de Daily Meetings.
 * Se designaron los roles correspondientes.
 * Se creó la organización en Github para la gestion del proyecto.
