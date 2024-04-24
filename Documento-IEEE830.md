@@ -1,3 +1,3 @@
 Link al drive:
 
-https://drive.google.com/file/d/1RBkOuIfBCmaNE6zr7iagjZViuNwbQ5No/view?usp=drive_link
+[Documento IEEE830](https://docs.google.com/document/d/1cb5GHgDyKVyJCbQML_e9_iqjl6Ur8BwK/edit?usp=sharing&ouid=117202555107988384067&rtpof=true&sd=true)
