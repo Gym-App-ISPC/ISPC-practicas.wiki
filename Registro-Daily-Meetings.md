@@ -1,11 +1,30 @@
-### 24/04/2024 PLANNING
+## Sprint 0
+### Sprint Planning
+> 24/04/2024
 * Se creó el registro de Daily Meetings.
 * Se designaron los roles correspondientes.
-* Se creó la organización en Github para la gestion del proyecto.
+* Se creó la organización en Github para la gestión del proyecto.
 * Se analizó el estado actual de la web y lo que se puede mejorar.
 * Se idearon y repartieron las historias de usuario nuevas.
-* Se creo el tablero Kanban para tener una representacion gráfica del estado del proyecto.
+* Se creó el tablero Kanban para tener una representacion gráfica del estado del proyecto.
 * Se creó el documento IEEE830.
+### Daily
+> 26/04/2024
+* Revisión general de los ítems a entregar
+* Retrospectiva de lo trabajado.
+### Retrospectiva
+[Enlace Retrospectiva](https://ideaboardz.com/for/Sprint%200/5275825)
 
+
+## Sprint 1
+### Sprint Planning
+> 29/05/2024
+* Creación de milestone para el nuevo sprint
+* Definición de issues
+* Asignación de issues
+### Daily
+> 07/05/2024
+* Revisión de tareas realizadas hasta el momento
+* Discusión de problemas encontrados y posibles soluciones
 
 
