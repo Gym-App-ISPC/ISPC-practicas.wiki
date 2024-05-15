@@ -27,4 +27,6 @@
 * Revisión de tareas realizadas hasta el momento
 * Discusión de problemas encontrados y posibles soluciones
 
+### Retrospectiva
+
 
