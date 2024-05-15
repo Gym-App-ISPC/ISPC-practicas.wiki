@@ -30,3 +30,7 @@
 ### Retrospectiva
 
 [Retro 14/05 sprint 1](https://drive.google.com/file/d/1qJayhsuQrukSIqQS9GJYpP0qjfvfdqjL/view?usp=sharing )
+En base a la Review que tuvimos el día 14/05 pudimos pulir y realizar las mejoras que se pedían para la correcta realización del Sprint 1. En base a eso el equipo llevó a cabo las mejoras.
+
+-Realización del CRUD en el dashboard del administrador para poder agregar, editar y/o eliminar un plan. 
+[adjuntar imágenes]
